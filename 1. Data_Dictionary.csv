@@ -1,0 +1,31 @@
+Table_Name,Column_Name,Description
+FactSales,SalesLineID,Unique sales line identifier (primary key).
+FactSales,OrderID,Order identifier; multiple sales lines may belong to one order.
+FactSales,OrderDate,Date of the transaction/order.
+FactSales,CustomerID,Foreign key to DimCustomers.CustomerID.
+FactSales,ProductID,Foreign key to DimProducts.ProductID.
+FactSales,Quantity,Number of units sold on the line.
+FactSales,UnitPriceINR,Selling price per unit before discount.
+FactSales,DiscountPct,Discount rate as a decimal (e.g. 0.10 = 10%).
+FactSales,DiscountINR,Discount amount in INR.
+FactSales,SalesAmountINR,Net sales amount after discount.
+FactSales,TotalCostINR,Total cost for the line.
+FactSales,ProfitINR,Sales amount less total cost.
+FactSales,PaymentMode,Payment method used for the order.
+FactSales,OrderStatus,"Delivered, Shipped, Processing, Cancelled or Returned."
+FactSales,ShippingDays,"Number of days taken / expected for shipping, where available."
+FactSales,DeliveryStatus,Delivery/fulfilment status.
+FactSales,SalesChannel,"Website, Mobile App or Marketplace."
+FactSales,IsReturned,"1 if returned, otherwise 0."
+FactSales,IsCancelled,"1 if cancelled, otherwise 0."
+DimCustomers,CustomerID,Unique customer identifier (primary key).
+DimCustomers,FirstName / LastName,Customer name fields.
+DimCustomers,Gender / Age,Customer demographic attributes.
+DimCustomers,City / State / Region,Customer geographic attributes.
+DimCustomers,CustomerSegment,"Consumer, Corporate or Small Business."
+DimCustomers,SignupDate,Customer registration date.
+DimProducts,ProductID,Unique product identifier (primary key).
+DimProducts,ProductName,Product display name.
+DimProducts,Category / SubCategory,Product classification fields.
+DimProducts,Brand,Product brand.
+DimProducts,ListPriceINR / UnitCostINR,Reference list price and unit cost in INR.
