@@ -1,0 +1,122 @@
+ProductID,ProductName,Category,SubCategory,Brand,ListPriceINR,UnitCostINR,Product Price Bands
+PROD0001,NovaTech Haircare 001,Beauty & Personal Care,Haircare,Pureglow,9699,6090,Premium
+PROD0002,HomeEase Kitchen 002,Home & Kitchen,Haircare,Nextgen,15139,10156,Premium
+PROD0003,PureGlow Home 003,Home & Kitchen,Kitchen Appliances,Dailyneeds,21605,10734,Premium
+PROD0004,NextGen Stationery 004,Books & Stationery,Home Decor,Urbanstyle,100,20369,Budget
+PROD0005,Zenith Footwear 005,Fashion,Stationery,Novatech,922,589,Budget
+PROD0006,DailyNeeds Home 006,Home & Kitchen,Footwear,Homeease,14094,9477,Premium
+PROD0007,NovaTech Sportswear 007,Sports & Outdoors,Home Decor,Novatech,7073,3481,Luxury
+PROD0008,PureGlow Men 008,Fashion,Sportswear,Zenith,1740,1146,Economy
+PROD0009,DailyNeeds Office 009,Books & Stationery,Men Clothing,Brightpage,3862,2854,Mid-Range
+PROD0010,DailyNeeds Cameras 010,Electronics,Office Supplies,Dailyneeds,2736,2061,Economy
+PROD0011,ActivePro Haircare 011,Beauty & Personal Care,Cameras,Brightpage,1680,907,Economy
+PROD0012,PureGlow Books 012,Books & Stationery,Haircare,Dailyneeds,30833,21013,Premium
+PROD0013,BrightPage Men 013,Fashion,Books,Pureglow,1515,779,Economy
+PROD0014,BrightPage Furniture 014,Home & Kitchen,Men Clothing,Nextgen,11593,7230,Premium
+PROD0015,Aero Audio 015,Electronics,Furniture,Dailyneeds,2332,1486,Economy
+PROD0016,HomeEase Accessories 016,Electronics,Audio,Activepro,21156,15669,Premium
+PROD0017,Aero Personal 017,Beauty & Personal Care,Accessories,Dailyneeds,2636,1331,Economy
+PROD0018,ActivePro Skincare 018,Beauty & Personal Care,Personal Care,Activepro,4129,3027,Mid-Range
+PROD0019,BrightPage Books 019,Books & Stationery,Skincare,Pureglow,8381,4238,Premium
+PROD0020,ActivePro Watches 020,Fashion,Books,Brightpage,4590,2504,Mid-Range
+PROD0021,ActivePro Mobiles 021,Electronics,Watches,Zenith,440,258,Budget
+PROD0022,BrightPage Books 022,Books & Stationery,Mobiles,Urbanstyle,34937,23567,Premium
+PROD0023,NovaTech Personal 023,Beauty & Personal Care,Books,Zenith,0,946,Budget
+PROD0024,NovaTech Accessories 024,Sports & Outdoors,Personal Care,Brightpage,571,373,Budget
+PROD0025,UrbanStyle Books 025,Books & Stationery,Accessories,Urbanstyle,100,339,Budget
+PROD0026,Zenith Fitness 026,Sports & Outdoors,Books,Dailyneeds,904,660,Budget
+PROD0027,Zenith Fitness 027,Sports & Outdoors,Fitness,Aero,475,242,Budget
+PROD0028,UrbanStyle Fitness 028,Sports & Outdoors,Fitness,Novatech,0,6576,Budget
+PROD0029,DailyNeeds Fitness 029,Sports & Outdoors,Fitness,Urbanstyle,100,716,Budget
+PROD0030,PureGlow Haircare 030,Beauty & Personal Care,Fitness,Zenith,540,260,Budget
+PROD0031,UrbanStyle Storage 031,Home & Kitchen,Haircare,Nextgen,787,488,Budget
+PROD0032,Aero Mobiles 032,Electronics,Storage,Aero,6300,4188,Luxury
+PROD0033,NovaTech Furniture 033,Home & Kitchen,Mobiles,Urbanstyle,908,486,Budget
+PROD0034,Aero Office 034,Books & Stationery,Furniture,Novatech,15499,11675,Premium
+PROD0035,NovaTech Accessories 035,Electronics,Office Supplies,Urbanstyle,1088,651,Economy
+PROD0036,NextGen Fitness 036,Sports & Outdoors,Accessories,Pureglow,1166,744,Economy
+PROD0037,ActivePro Books 037,Books & Stationery,Fitness,Aero,1624,804,Economy
+PROD0038,DailyNeeds Books 038,Books & Stationery,Books,Aero,3917,2049,Mid-Range
+PROD0039,BrightPage Accessories 039,Electronics,Books,Urbanstyle,905,699,Budget
+PROD0040,NextGen Men 040,Fashion,Accessories,Novatech,822,535,Budget
+PROD0041,BrightPage Storage 041,Home & Kitchen,Men Clothing,Dailyneeds,5156,3641,Luxury
+PROD0042,ActivePro Furniture 042,Home & Kitchen,Storage,Aero,10328,6157,Premium
+PROD0043,ActivePro Laptops 043,Electronics,Furniture,Zenith,954,548,Budget
+PROD0044,UrbanStyle Haircare 044,Beauty & Personal Care,Laptops,Zenith,12492,7315,Premium
+PROD0045,HomeEase Skincare 045,Beauty & Personal Care,Haircare,Zenith,571,388,Budget
+PROD0046,BrightPage Laptops 046,Electronics,Skincare,Nextgen,12672,9739,Premium
+PROD0047,Aero Fitness 047,Sports & Outdoors,Laptops,Activepro,1157,850,Economy
+PROD0048,DailyNeeds Accessories 048,Sports & Outdoors,Fitness,Homeease,1110,850,Economy
+PROD0049,DailyNeeds Books 049,Books & Stationery,Accessories,Zenith,15073,9706,Premium
+PROD0050,NovaTech Books 050,Books & Stationery,Books,Novatech,573,300,Budget
+PROD0051,PureGlow Accessories 051,Electronics,Books,Activepro,23068,13051,Premium
+PROD0052,Zenith Makeup 052,Beauty & Personal Care,Accessories,Aero,12007,8563,Premium
+PROD0053,BrightPage Books 053,Books & Stationery,Makeup,Zenith,689,465,Budget
+PROD0054,ActivePro Skincare 054,Beauty & Personal Care,Books,Brightpage,9013,4948,Premium
+PROD0055,NovaTech Skincare 055,Beauty & Personal Care,Skincare,Brightpage,2269,1153,Economy
+PROD0056,HomeEase Furniture 056,Home & Kitchen,Skincare,Urbanstyle,2074,1272,Economy
+PROD0057,Zenith Men 057,Fashion,Furniture,Urbanstyle,687,336,Budget
+PROD0058,NextGen Cameras 058,Electronics,Men Clothing,Homeease,2234,1712,Economy
+PROD0059,Zenith Storage 059,Home & Kitchen,Cameras,Brightpage,474,269,Budget
+PROD0060,HomeEase Women 060,Fashion,Storage,Novatech,13449,9831,Premium
+PROD0061,PureGlow Office 061,Books & Stationery,Women Clothing,Urbanstyle,11718,8796,Premium
+PROD0062,PureGlow Laptops 062,Electronics,Office Supplies,Urbanstyle,2358,1700,Economy
+PROD0063,ActivePro Sportswear 063,Sports & Outdoors,Laptops,Pureglow,22348,15778,Premium
+PROD0064,PureGlow Accessories 064,Electronics,Sportswear,Pureglow,30997,20255,Premium
+PROD0065,NovaTech Men 065,Fashion,Accessories,Brightpage,17277,8705,Premium
+PROD0066,NovaTech Storage 066,Home & Kitchen,Men Clothing,Novatech,4318,2294,Mid-Range
+PROD0067,UrbanStyle Cameras 067,Electronics,Storage,Pureglow,10686,8171,Premium
+PROD0068,PureGlow Men 068,Fashion,Cameras,Activepro,2942,1939,Economy
+PROD0069,Aero Mobiles 069,Electronics,Men Clothing,Activepro,4121,2714,Mid-Range
+PROD0070,Aero Office 070,Books & Stationery,Mobiles,Brightpage,1981,1031,Economy
+PROD0071,BrightPage Men 071,Fashion,Office Supplies,Homeease,1776,1215,Economy
+PROD0072,DailyNeeds Furniture 072,Home & Kitchen,Men Clothing,Zenith,553,274,Budget
+PROD0073,NextGen Accessories 073,Sports & Outdoors,Furniture,Nextgen,1894,1344,Economy
+PROD0074,NovaTech Stationery 074,Books & Stationery,Accessories,Novatech,2432,1804,Economy
+PROD0075,ActivePro Watches 075,Fashion,Stationery,Pureglow,5448,3972,Luxury
+PROD0076,DailyNeeds Footwear 076,Fashion,Watches,Dailyneeds,1000,694,Economy
+PROD0077,NextGen Storage 077,Home & Kitchen,Footwear,Aero,1687,1147,Economy
+PROD0078,PureGlow Cameras 078,Electronics,Storage,Homeease,10507,5439,Premium
+PROD0079,NextGen Accessories 079,Electronics,Cameras,Aero,17430,9115,Premium
+PROD0080,Aero Men 080,Fashion,Accessories,Homeease,100,963,Budget
+PROD0081,UrbanStyle Sportswear 081,Sports & Outdoors,Men Clothing,Nextgen,34870,25301,Premium
+PROD0082,Aero Makeup 082,Beauty & Personal Care,Sportswear,Activepro,0,1128,Budget
+PROD0083,UrbanStyle Sportswear 083,Sports & Outdoors,Makeup,Nextgen,5602,3380,Luxury
+PROD0084,DailyNeeds Fitness 084,Sports & Outdoors,Sportswear,Dailyneeds,13646,9832,Premium
+PROD0085,Zenith Makeup 085,Beauty & Personal Care,Fitness,Aero,900,492,Budget
+PROD0086,ActivePro Personal 086,Beauty & Personal Care,Makeup,Nextgen,1785,1036,Economy
+PROD0087,NovaTech Stationery 087,Books & Stationery,Personal Care,Zenith,536,310,Budget
+PROD0088,Aero Haircare 088,Beauty & Personal Care,Stationery,Urbanstyle,552,369,Budget
+PROD0089,PureGlow Skincare 089,Beauty & Personal Care,Haircare,Activepro,436,209,Budget
+PROD0090,PureGlow Makeup 090,Beauty & Personal Care,Skincare,Zenith,728,395,Budget
+PROD0091,HomeEase Storage 091,Home & Kitchen,Makeup,Dailyneeds,842,454,Budget
+PROD0092,DailyNeeds Men 092,Fashion,Storage,Pureglow,753,473,Budget
+PROD0093,HomeEase Audio 093,Electronics,Men Clothing,Brightpage,560,293,Budget
+PROD0094,Zenith Women 094,Fashion,Audio,Brightpage,1785,1335,Economy
+PROD0095,Aero Women 095,Fashion,Women Clothing,Zenith,12083,5929,Premium
+PROD0096,PureGlow Kitchen 096,Home & Kitchen,Women Clothing,Activepro,1986,1017,Economy
+PROD0097,BrightPage Skincare 097,Beauty & Personal Care,Kitchen Appliances,Urbanstyle,8447,6104,Premium
+PROD0098,ActivePro Women 098,Fashion,Skincare,Homeease,3806,2674,Mid-Range
+PROD0099,NextGen Office 099,Books & Stationery,Women Clothing,Activepro,17930,8686,Premium
+PROD0100,UrbanStyle Stationery 100,Books & Stationery,Office Supplies,Homeease,8121,5195,Premium
+PROD0101,NextGen Skincare 101,Beauty & Personal Care,Stationery,Zenith,14133,6920,Premium
+PROD0102,NextGen Books 102,Books & Stationery,Skincare,Aero,13689,7818,Premium
+PROD0103,ActivePro Outdoor 103,Sports & Outdoors,Books,Zenith,10719,7953,Premium
+PROD0104,NovaTech Laptops 104,Electronics,Outdoor Gear,Nextgen,6688,4402,Luxury
+PROD0105,HomeEase Stationery 105,Books & Stationery,Laptops,Urbanstyle,6995,3777,Luxury
+PROD0106,Zenith Skincare 106,Beauty & Personal Care,Stationery,Aero,1879,1270,Economy
+PROD0107,HomeEase Sportswear 107,Sports & Outdoors,Skincare,Pureglow,1915,989,Economy
+PROD0108,NextGen Skincare 108,Beauty & Personal Care,Sportswear,Activepro,0,482,Budget
+PROD0109,Zenith Accessories 109,Electronics,Skincare,Dailyneeds,10388,7753,Premium
+PROD0110,NovaTech Personal 110,Beauty & Personal Care,Accessories,Zenith,11528,7493,Premium
+PROD0111,DailyNeeds Storage 111,Home & Kitchen,Personal Care,Zenith,497,345,Budget
+PROD0112,HomeEase Fitness 112,Sports & Outdoors,Storage,Zenith,10493,5253,Premium
+PROD0113,Zenith Personal 113,Beauty & Personal Care,Fitness,Novatech,1905,996,Economy
+PROD0114,ActivePro Skincare 114,Beauty & Personal Care,Personal Care,Activepro,710,364,Budget
+PROD0115,DailyNeeds Men 115,Fashion,Skincare,Nextgen,857,546,Budget
+PROD0116,PureGlow Home 116,Home & Kitchen,Men Clothing,Brightpage,21257,16362,Premium
+PROD0117,NovaTech Kitchen 117,Home & Kitchen,Home Decor,Brightpage,1503,996,Economy
+PROD0118,BrightPage Kitchen 118,Home & Kitchen,Kitchen Appliances,Novatech,20304,10770,Premium
+PROD0119,DailyNeeds Furniture 119,Home & Kitchen,Kitchen Appliances,Homeease,476,260,Budget
+PROD0120,UrbanStyle Stationery 120,Books & Stationery,Furniture,Urbanstyle,20930,16197,Premium
+,,,,,,,
